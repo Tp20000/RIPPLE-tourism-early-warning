@@ -1,0 +1,155 @@
+series,onset,recovered,duration,censored,depth,panel
+Himachal Pradesh Domestic,2011-02-01,2011-03-01,1,False,-0.2723454801917597,official
+Himachal Pradesh Domestic,2012-01-01,2012-05-01,4,False,-0.5055838905773644,official
+Himachal Pradesh Domestic,2013-01-01,2013-12-01,11,False,-0.5610303649370513,official
+Himachal Pradesh Domestic,2014-05-01,2014-08-01,3,False,-0.4894145354235824,official
+Himachal Pradesh Domestic,2014-10-01,2014-11-01,1,False,-0.16340568336615244,official
+Himachal Pradesh Domestic,2014-12-01,2015-01-01,1,False,-0.22431745933382477,official
+Himachal Pradesh Domestic,2015-12-01,2016-01-01,1,False,-0.2880346164823815,official
+Himachal Pradesh Domestic,2018-02-01,2020-01-01,23,False,-0.36431105667560687,official
+Himachal Pradesh Domestic,2020-02-01,,1,True,-0.5780135790433829,official
+Himachal Pradesh Domestic,2023-08-01,2023-09-01,1,False,-0.24256939889616336,official
+Himachal Pradesh Domestic,2023-10-01,2023-12-01,2,False,-0.19490115127954585,official
+Himachal Pradesh Domestic,2025-05-01,2025-08-01,3,False,-0.4936807880611024,official
+Himachal Pradesh Domestic,2025-09-01,,4,True,-0.5752717676765863,official
+Himachal Pradesh Foreign,2012-02-01,2012-05-01,3,False,-0.26828318581882077,official
+Himachal Pradesh Foreign,2012-07-01,2012-10-01,3,False,-0.3539088794668164,official
+Himachal Pradesh Foreign,2013-03-01,2013-11-01,8,False,-0.7698458791023188,official
+Himachal Pradesh Foreign,2014-05-01,2015-01-01,8,False,-0.6475135022754342,official
+Himachal Pradesh Foreign,2015-12-01,2016-01-01,1,False,-0.7604112675820408,official
+Himachal Pradesh Foreign,2016-12-01,2017-01-01,1,False,-0.2512481784099207,official
+Himachal Pradesh Foreign,2018-07-01,2019-04-01,9,False,-0.779357089786432,official
+Himachal Pradesh Foreign,2019-06-01,2019-11-01,5,False,-0.6218522091858351,official
+Himachal Pradesh Foreign,2020-02-01,,1,True,-0.7947116028045133,official
+Himachal Pradesh Foreign,2025-08-01,2025-10-01,2,False,-0.50220942483506,official
+India Foreign Tourist Arrivals,2009-02-01,2009-04-01,2,False,-0.22193290508052416,official
+India Foreign Tourist Arrivals,2025-03-01,2025-12-01,9,False,-0.37722399781992827,official
+Jammu Domestic,2016-08-01,2016-12-01,4,False,-0.3547116740697588,official
+Jammu Domestic,2019-02-01,2019-04-01,2,False,-0.25925066183373346,official
+Jammu Domestic,2019-08-01,2019-10-01,2,False,-0.19397047955154334,official
+Jammu Domestic,2019-12-01,2020-02-01,2,False,-0.2331935791330231,official
+Kashmir Domestic,2016-08-01,2017-02-01,6,False,-1.0097941335965455,official
+Kashmir Domestic,2017-04-01,2017-07-01,3,False,-0.6704736977486341,official
+Kashmir Domestic,2018-02-01,2018-07-01,5,False,-0.5511589856796966,official
+Kashmir Domestic,2018-11-01,2019-06-01,7,False,-1.333397690238095,official
+Kashmir Domestic,2019-08-01,,7,True,-3.1440424747345417,official
+Kashmir Domestic,2023-08-01,2023-09-01,1,False,-0.22195941855299212,official
+Kashmir Foreign,2016-07-01,2017-03-01,8,False,-1.1278256611340114,official
+Kashmir Foreign,2017-06-01,2017-08-01,2,False,-0.21866683647173502,official
+Kashmir Foreign,2019-05-01,,10,True,-2.0950652573625552,official
+Kerala Domestic,2018-08-01,2018-12-01,4,False,-0.1921439219535101,official
+Kerala Foreign,2001-05-01,2001-12-01,7,False,-0.38565925265731127,official
+Kerala Foreign,2004-10-01,2004-11-01,1,False,-0.22148235625789828,official
+Kerala Foreign,2005-01-01,2005-03-01,2,False,-0.20137403861870817,official
+Kerala Foreign,2005-04-01,2005-11-01,7,False,-0.3093757662773341,official
+Kerala Foreign,2009-01-01,2010-04-01,15,False,-0.34670976694203554,official
+Kerala Foreign,2010-05-01,2010-09-01,4,False,-0.2114108913723662,official
+Kerala Foreign,2010-11-01,2011-02-01,3,False,-0.19546755601768692,official
+Kerala Foreign,2017-09-01,2017-11-01,2,False,-0.1971435383682104,official
+Kerala Foreign,2018-08-01,2018-12-01,4,False,-0.42114734957169986,official
+Kerala Foreign,2020-02-01,,1,True,-0.23513120830295983,official
+Rajasthan Domestic,2017-05-01,2017-06-01,1,False,-0.22816930245490305,official
+Rajasthan Domestic,2018-04-01,2018-06-01,2,False,-0.25857608179147246,official
+Rajasthan Domestic,2019-02-01,2019-03-01,1,False,-0.35142894371230127,official
+Rajasthan Domestic,2019-04-01,2019-08-01,4,False,-0.21263896189475592,official
+Rajasthan Domestic,2020-02-01,,1,True,-0.2983820139034745,official
+Rajasthan Foreign,2015-08-01,2015-12-01,4,False,-0.23286187396493843,official
+Rajasthan Foreign,2016-04-01,2016-07-01,3,False,-0.17606261165526635,official
+Rajasthan Foreign,2019-07-01,,8,True,-0.3189902940358429,official
+Rajasthan Foreign,2025-05-01,,8,True,-0.37588782870674237,official
+Vaishno Devi Yatris,1989-02-01,1989-07-01,5,False,-0.18490583607940858,official
+Vaishno Devi Yatris,1990-03-01,1990-06-01,3,False,-0.19112058570673246,official
+Vaishno Devi Yatris,1990-09-01,1991-02-01,5,False,-0.7242502172417883,official
+Vaishno Devi Yatris,1992-02-01,1992-03-01,1,False,-0.2587391353428788,official
+Vaishno Devi Yatris,1992-11-01,1993-01-01,2,False,-0.18336565762850768,official
+Vaishno Devi Yatris,1993-07-01,1993-12-01,5,False,-0.40308935703847765,official
+Vaishno Devi Yatris,1994-02-01,1994-05-01,3,False,-0.22303797802544273,official
+Vaishno Devi Yatris,1994-08-01,1994-11-01,3,False,-0.2762714017582057,official
+Vaishno Devi Yatris,1995-01-01,1995-03-01,2,False,-0.22070288217157163,official
+Vaishno Devi Yatris,1995-09-01,1995-12-01,3,False,-0.24598788653766085,official
+Vaishno Devi Yatris,1996-09-01,1996-11-01,2,False,-0.1641157555376827,official
+Vaishno Devi Yatris,1996-12-01,1997-02-01,2,False,-0.2447941284737877,official
+Vaishno Devi Yatris,1997-12-01,1998-02-01,2,False,-0.3128041559583351,official
+Vaishno Devi Yatris,1998-03-01,1998-05-01,2,False,-0.17929801722974348,official
+Vaishno Devi Yatris,1998-06-01,1998-07-01,1,False,-0.21496078501037474,official
+Vaishno Devi Yatris,1999-06-01,1999-09-01,3,False,-0.5092020786546159,official
+Vaishno Devi Yatris,2000-03-01,2000-04-01,1,False,-0.19382452267042335,official
+Vaishno Devi Yatris,2001-09-01,2002-08-01,11,False,-0.4707024030272346,official
+Vaishno Devi Yatris,2002-10-01,2003-02-01,4,False,-0.2048478209118867,official
+Vaishno Devi Yatris,2007-03-01,2007-05-01,2,False,-0.1996285995848699,official
+Vaishno Devi Yatris,2007-07-01,2007-09-01,2,False,-0.17131928915643618,official
+Vaishno Devi Yatris,2008-02-01,2008-03-01,1,False,-0.21798907942370463,official
+Vaishno Devi Yatris,2008-07-01,2009-01-01,6,False,-1.0265251585025557,official
+Vaishno Devi Yatris,2009-06-01,2009-07-01,1,False,-0.17217935481958996,official
+Vaishno Devi Yatris,2010-06-01,2010-07-01,1,False,-0.1810126010634242,official
+Vaishno Devi Yatris,2010-09-01,2010-10-01,1,False,-0.28825490061742437,official
+Vaishno Devi Yatris,2012-12-01,2015-11-01,35,False,-0.8283430293725134,official
+Vaishno Devi Yatris,2016-10-01,2016-12-01,2,False,-0.2593478957672304,official
+Vaishno Devi Yatris,2019-02-01,2019-06-01,4,False,-0.4005530096649585,official
+Vaishno Devi Yatris,2023-08-01,2023-09-01,1,False,-0.2108240201858142,official
+Vaishno Devi Yatris,2024-09-01,2024-10-01,1,False,-0.17851183889631014,official
+Vaishno Devi Yatris,2025-05-01,2025-12-01,7,False,-1.519030532508844,official
+AIR Amritsar,2019-09-01,,6,True,-0.2924325454011117,air
+AIR Amritsar,2025-04-01,2025-11-01,7,False,-0.5159951012213518,air
+AIR Amritsar,2025-12-01,2026-01-01,1,False,-0.19352281403959667,air
+AIR Amritsar,2026-03-01,2026-05-01,2,False,-0.5184187482160905,air
+AIR Amritsar,2026-07-01,,1,True,-0.20410453140833887,air
+AIR Andaman (Port Blair),2019-06-01,2019-08-01,2,False,-0.19206960299074818,air
+AIR Andaman (Port Blair),2019-11-01,,4,True,-0.20703787440956337,air
+AIR Andaman (Port Blair),2026-04-01,2026-05-01,1,False,-0.43736196660845333,air
+AIR Aurangabad (Ajanta-Ellora),2019-03-01,2019-11-01,8,False,-0.7757148419460768,air
+AIR Aurangabad (Ajanta-Ellora),2026-03-01,2026-05-01,2,False,-0.353071260819733,air
+AIR Aurangabad (Ajanta-Ellora),2026-07-01,,1,True,-0.18930590007184345,air
+AIR Darjeeling-Sikkim (Bagdogra),2025-03-01,2025-05-01,2,False,-0.16389587791868782,air
+AIR Goa,2025-03-01,2025-05-01,2,False,-0.21382893247051699,air
+AIR Goa,2026-03-01,2026-05-01,2,False,-0.3226888451102865,air
+"AIR Himachal (Kullu, Dharamsala, Shimla)",2019-02-01,2019-04-01,2,False,-0.30714410430911193,air
+"AIR Himachal (Kullu, Dharamsala, Shimla)",2025-04-01,2025-12-01,8,False,-0.5785123892541698,air
+"AIR Himachal (Kullu, Dharamsala, Shimla)",2026-01-01,2026-02-01,1,False,-0.26071435288080175,air
+"AIR Himachal (Kullu, Dharamsala, Shimla)",2026-03-01,,5,True,-0.7792830013898864,air
+AIR Jaipur,2019-04-01,2019-06-01,2,False,-0.17609262507585438,air
+AIR Jaipur,2019-07-01,,8,True,-0.2454152705471915,air
+AIR Jaipur,2025-04-01,2025-07-01,3,False,-0.39007354179476417,air
+AIR Jaipur,2026-03-01,2026-05-01,2,False,-0.30770159878020603,air
+AIR Jammu / Vaishno Devi,2018-09-01,2019-05-01,8,False,-0.2947744841987038,air
+AIR Jammu / Vaishno Devi,2019-08-01,2019-11-01,3,False,-0.20565301763445193,air
+AIR Jammu / Vaishno Devi,2019-12-01,2020-02-01,2,False,-0.21506749387406796,air
+AIR Jammu / Vaishno Devi,2023-05-01,2023-07-01,2,False,-0.37366554749903225,air
+AIR Jammu / Vaishno Devi,2023-12-01,2024-04-01,4,False,-0.26334352696292734,air
+AIR Jammu / Vaishno Devi,2025-05-01,2025-09-01,4,False,-0.6048662727036205,air
+AIR Jammu / Vaishno Devi,2025-12-01,2026-01-01,1,False,-0.2658201003120134,air
+AIR Jammu / Vaishno Devi,2026-07-01,,1,True,-0.20410768738892607,air
+AIR Jodhpur,2018-05-01,2018-09-01,4,False,-0.20256586554547026,air
+AIR Jodhpur,2019-04-01,2019-10-01,6,False,-1.0354421966826841,air
+AIR Jodhpur,2025-03-01,2025-06-01,3,False,-0.19096642301511468,air
+AIR Jodhpur,2025-07-01,2025-10-01,3,False,-0.17079635715711686,air
+AIR Jodhpur,2026-03-01,2026-05-01,2,False,-2.8720651737041023,air
+AIR Kashmir (Srinagar),2016-08-01,2017-03-01,7,False,-0.63117350157275,air
+AIR Kashmir (Srinagar),2019-12-01,,3,True,-0.3832313150691298,air
+AIR Kashmir (Srinagar),2023-05-01,2023-08-01,3,False,-0.26681637081279935,air
+AIR Kashmir (Srinagar),2025-05-01,2026-01-01,8,False,-1.0116033968412503,air
+AIR Kashmir (Srinagar),2026-04-01,2026-05-01,1,False,-0.255183425576142,air
+AIR Kashmir (Srinagar),2026-07-01,,1,True,-0.4572860426707233,air
+"AIR Kerala (Kochi, Trivandrum, Kozhikode, Kannur)",2018-08-01,2018-12-01,4,False,-0.23769210058725207,air
+"AIR Kerala (Kochi, Trivandrum, Kozhikode, Kannur)",2019-12-01,,3,True,-0.24316571854803679,air
+"AIR Kerala (Kochi, Trivandrum, Kozhikode, Kannur)",2025-03-01,2025-05-01,2,False,-0.17223840267519508,air
+"AIR Kerala (Kochi, Trivandrum, Kozhikode, Kannur)",2026-03-01,2026-05-01,2,False,-0.24714208131008228,air
+AIR Ladakh (Leh),2019-06-01,2019-10-01,4,False,-0.2750274269049317,air
+AIR Ladakh (Leh),2019-12-01,,3,True,-0.3533980580392632,air
+AIR Ladakh (Leh),2023-05-01,2023-09-01,4,False,-0.3655014382585165,air
+AIR Ladakh (Leh),2024-03-01,,2,True,-0.38671893079536235,air
+AIR Ladakh (Leh),2025-05-01,2025-11-01,6,False,-0.4301017302769131,air
+AIR Madurai,2019-04-01,2020-02-01,10,False,-0.43286836765002357,air
+AIR Madurai,2026-04-01,2026-05-01,1,False,-0.21027025882953126,air
+AIR Manipur (Imphal),2026-04-01,2026-05-01,1,False,-0.19790580875260702,air
+AIR Prayagraj,2017-04-01,2017-08-01,4,False,-0.21902462494597486,air
+AIR Prayagraj,2017-10-01,2017-12-01,2,False,-0.22169793353702807,air
+AIR Prayagraj,2024-04-01,,1,True,-0.2462180202957545,air
+AIR Prayagraj,2025-04-01,2025-06-01,2,False,-0.2660873159637114,air
+AIR Prayagraj,2025-11-01,2026-01-01,2,False,-0.21305485704381555,air
+AIR Prayagraj,2026-02-01,,6,True,-0.5576845811896829,air
+AIR Shirdi,2023-06-01,2023-11-01,5,False,-0.29387365015853445,air
+AIR Shirdi,2025-06-01,2026-06-01,12,False,-0.4272677164205299,air
+AIR Udaipur,2019-03-01,,12,True,-0.30992147113836277,air
+"AIR Uttarakhand (Dehradun, Pantnagar)",2025-09-01,2025-10-01,1,False,-0.19445276290787966,air
+AIR Varanasi,2026-07-01,,1,True,-0.19225020647594165,air
