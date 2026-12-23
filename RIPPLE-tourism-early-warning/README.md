@@ -4,7 +4,6 @@ Code, data and stored predictions for the paper
 
 > **Tourism risk detection and early warning for enhancing tourism resilience: Evidence from Indian destinations**
 
-
 RIPPLE (*Risk Identification and Persistence Projection for Loss-aware Early warning*) estimates, every month,
 the probability that a destination's arrivals will fall at least 15 % below their normal level one, two and
 three months ahead. It pools three global classifiers (logistic regression, random forest, LightGBM) trained
@@ -21,7 +20,7 @@ severity levels, recovery norms, likely drivers and action packages.
 | `run.py` | runs the pipeline step by step; every step is saved and skipped when it is already done |
 | `tests/test_integrity.py` | identity, label, normal-level and look-ahead checks |
 | `notebooks/RIPPLE_Colab.ipynb` | the same steps in Google Colab, with all outputs kept on Google Drive |
-| `results/predictions/` | out-of-sample predictions (test years 2014-2026) of RIPPLE and the comparison models |
+| `results/predictions/` | out-of-sample predictions (test years 2014-2026) of RIPPLE and the comparison models included here |
 | `results/tables/`, `results/figures/` | tables and figures produced from these predictions |
 
 ## Run it
@@ -80,8 +79,10 @@ Included in this repository: base rate, naive (persistence), seasonal naive, sea
 logistic regression + random forest + LightGBM on growth features, LSTM, GRU, the hierarchical attention LSTM
 of Verma et al. (2026, rebuilt from the published description) and its tuned version, Chronos-2 (zero-shot,
 cross-learning and with the normal level) and TabPFN-2 (stored predictions).
-The turning-point logit, the KLR signal approach, SARIMA and the seven neural forecasters of Table 4 were run in
-the reference environment; their code and predictions will be added to this repository.
+
+Not included: the turning-point logit, the KLR signal approach, SARIMA and the seven neural forecasters
+(N-BEATS, N-HiTS, TFT, PatchTST, DLinear, TiDE and DeepAR) reported in the paper. Their settings are listed in
+the appendix of the paper.
 
 ## Licence and citation
 
