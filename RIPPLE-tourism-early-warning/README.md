@@ -3,7 +3,7 @@
 Code, data and stored predictions for the paper
 
 > **Tourism risk detection and early warning for enhancing tourism resilience: Evidence from Indian destinations**
-> Tirth Patel and Sushil Kumar Tiwari, Indian Institute of Information Technology Lucknow.
+
 
 RIPPLE (*Risk Identification and Persistence Projection for Loss-aware Early warning*) estimates, every month,
 the probability that a destination's arrivals will fall at least 15 % below their normal level one, two and
@@ -90,7 +90,7 @@ Aviation. Official series: public statistics of the agencies listed above; cite 
 
 ```bibtex
 @misc{patel2026ripple,
-  author = {Patel, Tirth and Tiwari, Sushil Kumar},
+  author = {Tirth Patel},
   title  = {RIPPLE: Tourism risk detection and early warning for Indian destinations -- code, data and predictions},
   year   = {2026},
   url    = {https://github.com/Tp20000/RIPPLE-tourism-early-warning}
